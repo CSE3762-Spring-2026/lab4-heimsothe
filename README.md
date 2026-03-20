@@ -195,3 +195,6 @@ Rather than reading each file twice (once for per-chunk hashes, once for the ful
 | `makefile` | Build configuration for Linux |
 | `makefile-mac` | Build configuration for macOS (Homebrew OpenSSL paths) |
 | `Files/` | Test data directory containing sample image files |
+
+## Due Date
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/731At3ZP)
