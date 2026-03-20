@@ -1,2 +1,21 @@
 # DS_Store files
 .DS_Store
+
+# VS Code files
+.vscode/
+
+# Client and Server files
+client
+server
+client_send_array
+
+# Just for testing
+client_send_array.c
+
+# Client and Server directories
+client.dSYM/
+server.dSYM/
+client_send_array.dSYM/
+
+# Chunks directory
+Files/CHUNKS/
